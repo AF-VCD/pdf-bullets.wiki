@@ -13,6 +13,10 @@ Download code from gh-pages branch [here](https://github.com/AF-VCD/pdf-bullets/
 
 Saving and loading to/from JSON, abbreviations list, and thesaurus should still work.
 
+## Visitor Tracking
+
+Website visits are being tracked using AWS DynamoDB and a Lambda function. See [here](https://github.com/ckhordiasma/log-bullet-visitors) for details.
+
 ## Contributing
 
 _TODO_
