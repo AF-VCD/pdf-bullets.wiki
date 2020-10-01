@@ -9,7 +9,9 @@ This application is currently built using create-react-app in the node environme
 
     I'm a big fan of using Conda to manage my dependencies for various projects, as it keeps my base OS installation rather clean while allowing me to install custom dependencies for specific projects. 
 
-    `conda create -n pdfbullets`
-    `conda activate pdfbullets`
-    `conda install git`
-    `conda install -c conda-forge nodejs`
+```
+conda create -n pdfbullets
+conda activate pdfbullets
+conda install git
+conda install -c conda-forge nodejs
+```
